@@ -1,0 +1,14 @@
+{
+  "name": "تشاركو تشيكن · الطلبات",
+  "short_name": "طلبات تشاركو",
+  "start_url": "/staff/",
+  "scope": "/staff/",
+  "display": "standalone",
+  "background_color": "#4a1f19",
+  "theme_color": "#4a1f19",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "https://charco.sahalnaha.cloud/brand/favicon-tile.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
